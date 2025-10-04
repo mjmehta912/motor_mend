@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "138986154256",
+    "project_id": "megha-motermend-autoparts",
+    "storage_bucket": "megha-motermend-autoparts.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138986154256:android:95c79274673bc445dfdd95",
+        "android_client_info": {
+          "package_name": "com.example.auto_parts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2JQPphc2QXdw3qCeoAN4DkJHn7UvJjQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

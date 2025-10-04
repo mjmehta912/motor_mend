@@ -1,0 +1,206 @@
+{
+  "splashTitle": "MotorMend",
+  "textFieldHint": "Please Enter {fieldName}",
+  "@textFieldHint": {
+    "placeholders": {
+      "fieldName": {
+        "type": "String"
+      }
+    }
+  },
+  "dropDownHint": "Please Select {fieldName}",
+  "@dropDownHint": {
+    "placeholders": {
+      "fieldName": {
+        "type": "String"
+      }
+    }
+  },
+  "search": "Search",
+  "edit": "Edit",
+  "delete": "Delete",
+  "update": "Update",
+  "requiredField": "Please Enter this details",
+  "phone": "Phone Number",
+  "nothingToShow": "Nothing to show",
+  "somethingWentWrong": "Something went wrong",
+  "signInTitle": "Welcome",
+  "signInSubTitle": "Hello There, sign in to continue",
+  "userName": "User name",
+  "password": "Password",
+  "userNameRequired": "Please enter user name",
+  "passwordRequired": "Please enter password",
+  "login": "Login",
+  "invoices": "Invoices",
+  "ledger": "Ledger",
+  "outstanding": "Outstanding",
+  "profile": "Profile",
+  "searchHint": "Search Part No. or Item Name",
+  "addToCart": "Add to Cart",
+  "added": "Added",
+  "totalItems": "Total Items : {totalItems}",
+  "@totalItems": {
+    "placeholders": {
+      "totalItems": {
+        "type": "String"
+      }
+    }
+  },
+  "date": "{date}",
+  "@date": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "download": "Download",
+  "selectCompany": "Select Company",
+  "from": "From",
+  "to": "To",
+  "autoParts": "Auto Parts",
+  "cart": "My Cart",
+  "confirmOrder": "Confirm Order",
+  "description": "Description",
+  "debit": "Debit",
+  "credit": "Credit",
+  "balance": "Balance",
+  "debitShort": "Db",
+  "creditShort": "Cr",
+  "totalAmount": "Total: ₹{amount}",
+  "@totalAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paidAmount": "Paid: ₹{amount}",
+  "@paidAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "outstandingAmount": "Outstanding: ₹{amount}",
+  "@outstandingAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "totalOutstanding": "Total Outstanding: ₹{amount}",
+  "@totalOutstanding": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "resetPassword": "Reset Password",
+  "orders": "Orders",
+  "changeCompany": "Change Company",
+  "oldPassword": "Old Password",
+  "newPassword": "New Password",
+  "confirmPassword": "Confirm Password",
+  "customer": "Customer",
+  "chooseCustomer": "Choose a customer",
+  "toPlaceOrder": "to place an order",
+  "continueText": "Continue",
+  "logout": "Logout",
+  "remove": "Remove",
+  "due": "Due",
+  "selectCustomer": "Select Customer",
+  "pleaseAddQuantity": "Please add quantity",
+  "emptyCart": "Continue Shopping",
+  "apply": "Apply",
+  "status": "Status",
+  "invoiceNumber": "Invoice #",
+  "paid": "Paid",
+  "unpaid": "Unpaid",
+  "partlyPaid": "Partly Paid",
+  "filterInvoice": "Filter Invoice",
+  "clearAll": "Clear All",
+  "selectAll": "Select All",
+  "invoicePdfDownload": "Invoice PDF successfully downloaded to downloads folder",
+  "invoiceDetails": "Invoice Details",
+  "invoiceDetailsDate": "Date : {date}",
+  "@invoiceDetailsDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "invoiceDetailsInvoiceNumber": "INVNO : {invoiceNumber}",
+  "@invoiceDetailsInvoiceNumber": {
+    "placeholders": {
+      "invoiceNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "invoiceAmount": "Amount : ₹{amount}",
+  "@invoiceAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "rate": "Rate : ₹{rate}",
+  "@rate": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "quantity": "Quantity : {quantity}",
+  "@quantity": {
+    "placeholders": {
+      "quantity": {
+        "type": "String"
+      }
+    }
+  },
+  "ledgerPdfDownload": "Ledger PDF successfully downloaded to downloads folder",
+  "resetPasswordSuccess": "Password reset successfully",
+  "passwordNotMatch": "Password does not match with confirm password",
+  "generatePassword": "Generate Password",
+  "generatePasswordSuccess": "Password generated successfully",
+  "salesman": "Salesman",
+  "admin": "Admin",
+  "outstandingPdfDownload": "Outstanding PDF successfully downloaded to downloads folder",
+  "itemStockRate": "Item Stock & Rate",
+  "itemRate": "₹{rate}",
+  "@itemRate": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "itemStock": "Stock {stock}",
+  "@itemStock": {
+    "placeholders": {
+      "stock": {
+        "type": "String"
+      }
+    }
+  },
+  "itemStockUnit": "{unit}",
+  "@itemStockUnit": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "pdfDownload": "PDF successfully downloaded to downloads folder",
+  "noInvoicesForDateRange": "No invoices found for selected date range and customer",
+  "noLedgerForDateRange": "No ledger found for selected date range and customer",
+  "noOutstandingForCustomer": "No outstanding found for selected customer"
+}
